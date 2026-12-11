@@ -211,3 +211,12 @@ input:focus { outline: none; border-color: var(--slate); box-shadow: 0 0 0 3px c
   .brand small { display: none; }
   .btn { padding: 0 18px; }
 }
+
+/* ---------- Policy dialog (opened from footer links) ---------- */
+.policy-dlg { width: min(860px, calc(100vw - 24px)); max-height: calc(100dvh - 32px); position: fixed; }
+.policy-dlg .close { position: absolute; top: 12px; right: 12px; color: var(--ink); z-index: 2; background: var(--panel); }
+.policy-dlg .close:hover { background: var(--rule); }
+.policy-scroll { max-height: calc(100dvh - 32px); overflow-y: auto; padding: clamp(20px, 4vw, 40px); }
+.policy-dlg .policy { display: none; grid-template-columns: minmax(0, 1fr); gap: 12px; border: 0; margin: 0; padding: 0; }
+.policy-dlg .policy.on { display: grid; }
+.policy-dlg aside { padding-right: 48px; border-bottom: 1px solid var(--rule); padding-bottom: 14px; margin-bottom: 8px; }

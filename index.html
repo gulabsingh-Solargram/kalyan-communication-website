@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Kalyan Communication</title>
-<meta name="claude:search" content="A one-page corporate website for Kalyan Communication, a telecom-rooted company established in 2000 that is reconnecting with its customers. It has a hero with an illustrated signal tower, the company story, its values, a demo-only login window, and draft privacy, grievance redressal and cancellation and refund policies. White and slate design with a red accent, serif headings.">
+<meta name="claude:search" content="A one-page corporate website for Kalyan Communication, a telecom-rooted company established in 2000 that is reconnecting with its customers. It has a hero with an illustrated signal tower, the company story, its values, a demo-only login window, and privacy, grievance redressal and cancellation and refund policies that open from the footer. White and slate design with a red accent, serif headings.">
 <meta name="description" content="Kalyan Communication, established in 2000, is reconnecting with its customers.">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -38,7 +38,7 @@
       <span class="est"><span class="live-dot" aria-hidden="true"></span>EST. 2000 · Now live again</span>
       <h1>KALYAN COMMUNICATION<span>Connecting people since 2000</span></h1>
       <p class="tagline">Built on trust. Driven by communication. Here for the relationships that last.</p>
-      <p class="intro">Kalyan Communication was established in 2000 by Mr. Gulab Singh and began its journey in the telecom sector. After a few quieter years away from direct customer interaction, we are reopening our doors and reconnecting with the people who have always been at the heart of our work.</p>
+      <p class="intro">Kalyan Communication was established in 2000 by Mr. Gulab and began its journey in the telecom sector. After a few quieter years away from direct customer interaction, we are reopening our doors and reconnecting with the people who have always been at the heart of our work.</p>
       <div class="cta">
         <a class="btn" href="#story">Our story</a>
         <a class="btn ghost" href="#values">What we stand for</a>
@@ -126,11 +126,11 @@
       <h2>A familiar name, reconnecting</h2>
       <div>
         <p class="big">For more than two decades, Kalyan Communication has carried one simple belief: every good relationship begins with honest communication.</p>
-        <p>Our founder, Mr. Gulab Singh, started the company in 2000 in the telecom sector. For the past few years we have stepped back from direct customer interaction. Today we are coming back online with the same values, and with a renewed commitment to listening, responding and earning your trust every day.</p>
+        <p>Our founder, Mr. Gulab, started the company in 2000 in the telecom sector. For the past few years we have stepped back from direct customer interaction. Today we are coming back online with the same values, and with a renewed commitment to listening, responding and earning your trust every day.</p>
       </div>
     </div>
     <ol class="steps">
-      <li><span class="yr">2000</span><p>Kalyan Communication is established by Mr. Gulab Singh.</p></li>
+      <li><span class="yr">2000</span><p>Kalyan Communication is established by Mr. Gulab.</p></li>
       <li><span class="yr">Telecom</span><p>The company begins its journey in the telecom sector.</p></li>
       <li><span class="yr">A pause</span><p>A few years away from direct customer interaction.</p></li>
       <li class="now"><span class="yr">Today</span><p>We are live again and reconnecting with our customers.</p></li>
@@ -162,17 +162,41 @@
   </div>
 </section>
 
-<!-- ===================== POLICIES ===================== -->
-<section class="band" id="policies">
-  <div class="wrap">
-    <h2>Policies</h2>
-    <nav class="policies-nav" aria-label="Policies">
-      <a href="#privacy">Privacy Policy</a>
-      <a href="#grievance">Grievance Redressal Policy</a>
-      <a href="#refund">Cancellation / Refund Policy</a>
-    </nav>
-    <p class="draft-note"><strong>Draft for review.</strong> These policies are drafts. Highlighted items such as <span class="ph">[Contact Email]</span> must be completed, and the full text should be reviewed by a qualified legal professional before publication.</p>
+</main>
 
+<!-- ===================== FOOTER ===================== -->
+<footer class="band">
+  <div class="wrap">
+    <div>
+      <a class="brand" href="#home">
+        <svg viewBox="0 0 48 48" aria-hidden="true">
+          <circle cx="24" cy="24" r="23" fill="#e3120b"/>
+          <path d="M16 13v22M16 25l10-12M19.5 21.5 27 35" stroke="#fff" stroke-width="3.6" stroke-linecap="round" stroke-linejoin="round" fill="none"/>
+          <path d="M31 17a9 9 0 0 1 0 14M34.5 13.5a14 14 0 0 1 0 21" stroke="#fff" stroke-width="2.4" stroke-linecap="round" fill="none"/>
+        </svg>
+        <span><b>KALYAN COMMUNICATION</b><small>Est. 2000</small></span>
+      </a>
+      <p style="margin-top:16px;max-width:44ch">Built on trust. Driven by communication. Here for the relationships that last.</p>
+    </div>
+    <div>
+      <h4>Policies</h4>
+      <ul>
+        <li><a href="#privacy">Privacy Policy</a></li>
+        <li><a href="#grievance">Customer Grievance Redressal Policy</a></li>
+        <li><a href="#refund">Cancellation / Refund Policy</a></li>
+      </ul>
+    </div>
+    <div class="copy">
+      <span>&copy; <span id="year">2026</span> Kalyan Communication. All rights reserved.</span>
+      <span>Established 2000</span>
+    </div>
+  </div>
+</footer>
+
+<!-- ===================== POLICY DIALOG (opened from footer links) ===================== -->
+<dialog id="policyDlg" class="policy-dlg" aria-label="Policy">
+  <button class="close" id="policyClose" type="button" aria-label="Close policy">&times;</button>
+  <div class="policy-scroll">
     <!-- ---------- Privacy Policy ---------- -->
     <article class="policy" id="privacy">
       <aside>
@@ -206,8 +230,7 @@
         <p>We may update this policy from time to time. The updated version will be posted on this page with a revised date.</p>
         <h3>9. Contact</h3>
         <p>Kalyan Communication, <span class="ph">[Registered Address]</span><br>Email: <span class="ph">[Contact Email]</span></p>
-        <a class="top" href="#home">Back to top</a>
-      </div>
+              </div>
     </article>
 
     <!-- ---------- Grievance Redressal Policy ---------- -->
@@ -243,8 +266,7 @@
         <p>You may also have the right to approach the appropriate authority under <span class="ph">[Applicable Law]</span>.</p>
         <h3>5. Our commitment</h3>
         <p>Every grievance will be treated confidentially and without bias. Raising a concern will never affect how we treat you.</p>
-        <a class="top" href="#home">Back to top</a>
-      </div>
+              </div>
     </article>
 
     <!-- ---------- Cancellation / Refund Policy ---------- -->
@@ -274,41 +296,10 @@
         <p>Send your request with your name, order or reference number and reason to <span class="ph">[Contact Email]</span>, or write to us at <span class="ph">[Registered Address]</span>. We will confirm receipt and keep you informed of the outcome.</p>
         <h3>6. Changes</h3>
         <p>We may revise this policy from time to time. The version on this page at the time of your purchase will apply.</p>
-        <a class="top" href="#home">Back to top</a>
-      </div>
+              </div>
     </article>
   </div>
-</section>
-</main>
-
-<!-- ===================== FOOTER ===================== -->
-<footer class="band">
-  <div class="wrap">
-    <div>
-      <a class="brand" href="#home">
-        <svg viewBox="0 0 48 48" aria-hidden="true">
-          <circle cx="24" cy="24" r="23" fill="#e3120b"/>
-          <path d="M16 13v22M16 25l10-12M19.5 21.5 27 35" stroke="#fff" stroke-width="3.6" stroke-linecap="round" stroke-linejoin="round" fill="none"/>
-          <path d="M31 17a9 9 0 0 1 0 14M34.5 13.5a14 14 0 0 1 0 21" stroke="#fff" stroke-width="2.4" stroke-linecap="round" fill="none"/>
-        </svg>
-        <span><b>KALYAN COMMUNICATION</b><small>Est. 2000</small></span>
-      </a>
-      <p style="margin-top:16px;max-width:44ch">Built on trust. Driven by communication. Here for the relationships that last.</p>
-    </div>
-    <div>
-      <h4>Policies</h4>
-      <ul>
-        <li><a href="#privacy">Privacy Policy</a></li>
-        <li><a href="#grievance">Customer Grievance Redressal Policy</a></li>
-        <li><a href="#refund">Cancellation / Refund Policy</a></li>
-      </ul>
-    </div>
-    <div class="copy">
-      <span>&copy; <span id="year">2026</span> Kalyan Communication. All rights reserved.</span>
-      <span>Established 2000</span>
-    </div>
-  </div>
-</footer>
+</dialog>
 
 <!-- ===================== LOGIN DIALOG (visual demo only) ===================== -->
 <dialog id="loginDlg" aria-labelledby="loginTitle">
