@@ -1,4 +1,4 @@
-/* Kalyan Communication: language switch, WhatsApp links, policy window, login window.
+/* Kalyan Communication: language switch, WhatsApp links, service and policy window, login window.
    The login is visual only: nothing is stored or sent. */
 {
   const $ = id => document.getElementById(id);
@@ -12,11 +12,22 @@
 
   let lang = 'en', openId = null;
 
-  const fillPolicy = () => {
-    const p = POLICIES[lang][openId];
-    $('policyTitle').textContent = p.title;
-    $('policyBody').innerHTML = `<p class="date">${text[lang].updated}</p>` +
-      p.parts.map(([h, body]) => `<h3>${h}</h3>${body}`).join('');
+  // The information window shows a service (details.js) or a policy (policies.js)
+  const fillInfo = () => {
+    const t = text[lang], service = DETAILS[openId];
+    if (service) {
+      const [intro, points, tell] = service[lang];
+      $('infoTitle').textContent = t[service.key];
+      $('infoBody').innerHTML = `<p class="intro">${intro}</p>
+        <h3>${t.what}</h3><ul>${points.map(x => `<li>${x}</li>`).join('')}</ul>
+        <h3>${t.tell}</h3><p>${tell[0].toUpperCase() + tell.slice(1)}</p>
+        <div class="cta"><a class="btn" href="tel:+${PHONE}"><svg aria-hidden="true"><use href="#i-call"/></svg>${t.call}</a></div>`;
+    } else {
+      const p = POLICIES[lang][openId];
+      $('infoTitle').textContent = p.title;
+      $('infoBody').innerHTML = `<p class="date">${t.updated}</p>` +
+        p.parts.map(([h, body]) => `<h3>${h}</h3>${body}`).join('');
+    }
   };
 
   const setLang = (next, save) => {
@@ -27,13 +38,11 @@
     for (const el of all('[data-i-label]')) el.setAttribute('aria-label', t[el.dataset.iLabel]);
     for (const b of all('[data-lang]')) b.setAttribute('aria-pressed', b.dataset.lang === lang);
     for (const a of all('[data-wa]')) {
-      const s = a.dataset.wa;
-      const msg = s ? t.askAbout.replace('{s}', t[s]) : t.askAny;
-      a.href = `https://wa.me/${PHONE}?text=${encodeURIComponent(msg)}`;
+      a.href = `https://wa.me/${PHONE}?text=${encodeURIComponent(t.askAny)}`;
       a.target = '_blank';
       a.rel = 'noopener';
     }
-    if (openId) fillPolicy();
+    if (openId) fillInfo();
     if (save) try { localStorage.setItem('lang', lang); } catch {}
   };
 
@@ -45,27 +54,30 @@
   for (const b of all('[data-lang]')) b.addEventListener('click', () => setLang(b.dataset.lang, true));
 
   // Windows
-  const pdlg = $('policyDlg'), ldlg = $('loginDlg');
-  for (const d of [pdlg, ldlg]) {
+  const idlg = $('infoDlg'), ldlg = $('loginDlg');
+  for (const d of [idlg, ldlg]) {
     d.addEventListener('click', e => { if (e.target === d || e.target.closest('[data-close]')) d.close(); });
   }
 
-  // Policies open only from their links (or a direct address such as /#privacy)
-  const openPolicy = id => {
+  // The address decides what is open (for example /#crm or /#privacy), so links can be shared
+  // and the phone's Back button closes the window. Services in a hidden group stay closed.
+  const known = id => id in POLICIES.en ||
+    (id in DETAILS && !document.querySelector(`#services a[href="#${id}"]`).closest('[hidden]'));
+  const follow = () => {
+    const id = location.hash.slice(1);
+    if (!id || !known(id)) { if (idlg.open) idlg.close(); return; }
     openId = id;
-    fillPolicy();
-    if (!pdlg.open) pdlg.showModal();
-    $('policyBody').scrollTop = 0;
-    $('policyTitle').focus();
+    fillInfo();
+    if (!idlg.open) idlg.showModal();
+    $('infoBody').scrollTop = 0;
+    $('infoTitle').focus();
   };
-  pdlg.addEventListener('close', () => { openId = null; });
-  const fromHash = () => { const id = location.hash.slice(1); if (id in POLICIES.en) openPolicy(id); };
-  document.addEventListener('click', e => {
-    const id = e.target.closest('a[href^="#"]')?.getAttribute('href').slice(1);
-    if (id && id in POLICIES.en) { e.preventDefault(); openPolicy(id); }
+  idlg.addEventListener('close', () => {
+    openId = null;
+    if (known(location.hash.slice(1))) history.replaceState(null, '', location.pathname + location.search);
   });
-  addEventListener('hashchange', fromHash);
-  fromHash();
+  addEventListener('hashchange', follow);
+  follow();
 
   // Login
   const wipe = () => { $('username').value = ''; $('password').value = ''; };
