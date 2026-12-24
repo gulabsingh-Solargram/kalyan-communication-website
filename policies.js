@@ -18,7 +18,7 @@ const POLICIES = (() => {
       ['8. Limits on our liability', p('As far as the law allows, we are not responsible for indirect loss, such as lost profit, or for faults and delays caused by operators, banks, manufacturers or government bodies. Our total liability for an order is limited to the amount you paid us for it. Nothing here removes a right that the law does not allow us to limit.')],
       ['9. Events outside our control', p('We are not in breach if an order is delayed by events we cannot reasonably control, such as natural disasters, strikes, network failure, supply shortage or government orders.')],
       ['10. Law', p('Indian law applies to these terms. Disputes go to the courts in India that have jurisdiction.')],
-      ['11. Changes and contact', p(`We may update these terms. The version on this page when you order applies to that order. Questions: ${mail} or ${tel}.`)]
+      ['11. Changes and contact', p(`We may update these terms. The version on this page when you order applies to that order. Questions: ${mail} or ${tel}. Address: 242, NH753, Tirora Road, Kudwa, Gondia, Maharashtra 441614.`)]
     ]},
     privacy: { title: 'Privacy Policy', parts: [
       ['1. What this covers', p('This policy explains how Kalyan Communication handles personal data when you visit this website, contact us or do business with us.')],
@@ -30,7 +30,7 @@ const POLICIES = (() => {
       ['7. Security', p('We limit access to personal data and take reasonable steps to protect it. If a data breach affects you, we will inform you and the authorities as the law requires.')],
       ['8. Your rights', p(`Under applicable Indian law, including the Digital Personal Data Protection Act, 2023 as it comes into force, you can ask to see, correct or delete your data, withdraw your consent, or raise a complaint. Write to ${mail}. We may need to confirm your identity first.`)],
       ['9. Children', p('Our services are for businesses and adults. We do not knowingly collect data from anyone under 18.')],
-      ['10. Changes and contact', p(`We may update this policy and will change the date at the top. For privacy questions or complaints, contact ${mail} or ${tel}.`)]
+      ['10. Changes and contact', p(`We may update this policy and will change the date at the top. For privacy questions or complaints, contact ${mail} or ${tel}. Address: 242, NH753, Tirora Road, Kudwa, Gondia, Maharashtra 441614.`)]
     ]},
     cookies: { title: 'Cookie Policy', parts: [
       ['1. We do not use cookies', p('This website does not set cookies. It has no analytics, advertising or tracking tools, so we do not show a cookie banner.')],
@@ -56,7 +56,7 @@ const POLICIES = (() => {
       ['6. Your legal rights', p('This policy does not reduce any right you have under Indian law. If your quotation or invoice has specific refund terms, those apply to that order.')]
     ]},
     grievance: { title: 'Customer Grievance Redressal Policy', parts: [
-      ['1. How to raise a complaint', p(`Call or WhatsApp ${tel}, or write to ${mail} with “Grievance” in the subject. Include your name, phone number, order or invoice number, what went wrong, and any photos or documents.`)],
+      ['1. How to raise a complaint', p(`Call or WhatsApp ${tel}, or write to ${mail} with “Grievance” in the subject. Include your name, phone number, order or invoice number, what went wrong, and any photos or documents. You can also write to or visit us at 242, NH753, Tirora Road, Kudwa, Gondia, Maharashtra 441614.`)],
       ['2. What we do', ul('We confirm that we received your complaint within 2 working days.', 'We look into it and may ask you for more details.', 'We aim to resolve it within 30 days. If we need more time, we tell you why.')],
       ['3. If you are not satisfied', p(`Reply to our answer and ask for the Grievance Officer to review it. Write to ${mail} with “Attention: Grievance Officer” in the subject.`)],
       ['4. Complaints about an operator or bank', p('For a network, connection or banking problem, the operator or bank also has its own complaint process. We will tell you how to reach it.')],
@@ -76,7 +76,7 @@ const POLICIES = (() => {
       ['8. हमारी ज़िम्मेदारी की सीमा', p('कानून जहाँ तक अनुमति देता है, हम मुनाफे के नुकसान जैसी अप्रत्यक्ष हानि के लिए, या ऑपरेटर, बैंक, निर्माता या सरकारी विभाग के कारण हुई खराबी और देरी के लिए ज़िम्मेदार नहीं हैं। किसी ऑर्डर पर हमारी कुल ज़िम्मेदारी उस ऑर्डर के लिए आपके द्वारा दी गई रकम तक सीमित है। जिस अधिकार को कानून सीमित नहीं करने देता, वह बना रहता है।')],
       ['9. हमारे नियंत्रण से बाहर की घटनाएँ', p('प्राकृतिक आपदा, हड़ताल, नेटवर्क बंद होने, सप्लाई की कमी या सरकारी आदेश जैसी घटनाओं से देरी हो, तो इसे शर्तों का उल्लंघन नहीं माना जाएगा।')],
       ['10. कानून', p('इन शर्तों पर भारतीय कानून लागू है। विवाद भारत के अधिकार-क्षेत्र वाले न्यायालय में जाएँगे।')],
-      ['11. बदलाव और संपर्क', p(`हम ये शर्तें बदल सकते हैं। ऑर्डर के समय इस पेज पर जो शर्तें हों, वही उस ऑर्डर पर लागू होंगी। सवाल हो तो संपर्क करें: ${mail} या ${tel}।`)]
+      ['11. बदलाव और संपर्क', p(`हम ये शर्तें बदल सकते हैं। ऑर्डर के समय इस पेज पर जो शर्तें हों, वही उस ऑर्डर पर लागू होंगी। सवाल हो तो संपर्क करें: ${mail} या ${tel}। पता: 242, NH753, तिरोड़ा रोड, कुड़वा, गोंदिया, महाराष्ट्र 441614।`)]
     ]},
     privacy: { title: 'प्राइवेसी पॉलिसी', parts: [
       ['1. यह पॉलिसी किस बारे में है', p('जब आप यह वेबसाइट देखते हैं, हमसे संपर्क करते हैं या हमारे साथ व्यवसाय करते हैं, तब कल्याण कम्युनिकेशन आपकी निजी जानकारी को कैसे संभालता है, यह यहाँ बताया गया है।')],
@@ -88,7 +88,7 @@ const POLICIES = (() => {
       ['7. सुरक्षा', p('निजी जानकारी तक पहुँच सीमित रखी जाती है और उसकी सुरक्षा के लिए उचित कदम उठाए जाते हैं। यदि डेटा लीक का असर आप पर पड़ता है, तो कानून के अनुसार आपको और संबंधित विभाग को सूचना दी जाएगी।')],
       ['8. आपके अधिकार', p(`लागू भारतीय कानून के तहत, जिसमें लागू होने पर डिजिटल व्यक्तिगत डेटा संरक्षण अधिनियम, 2023 भी शामिल है, आप अपनी जानकारी देखने, सुधारने या हटाने, सहमति वापस लेने या शिकायत करने को कह सकते हैं। ${mail} पर लिखें। पहले आपकी पहचान की पुष्टि ज़रूरी हो सकती है।`)],
       ['9. बच्चे', p('हमारी सेवाएँ व्यवसायों और वयस्कों के लिए हैं। हम जानबूझकर 18 साल से कम उम्र वालों की जानकारी नहीं लेते।')],
-      ['10. बदलाव और संपर्क', p(`हम यह पॉलिसी बदल सकते हैं और तब ऊपर की तारीख भी बदलेगी। प्राइवेसी से जुड़े सवाल या शिकायत के लिए संपर्क करें: ${mail} या ${tel}।`)]
+      ['10. बदलाव और संपर्क', p(`हम यह पॉलिसी बदल सकते हैं और तब ऊपर की तारीख भी बदलेगी। प्राइवेसी से जुड़े सवाल या शिकायत के लिए संपर्क करें: ${mail} या ${tel}। पता: 242, NH753, तिरोड़ा रोड, कुड़वा, गोंदिया, महाराष्ट्र 441614।`)]
     ]},
     cookies: { title: 'कुकी पॉलिसी', parts: [
       ['1. हम कुकी का इस्तेमाल नहीं करते', p('यह वेबसाइट कोई कुकी नहीं लगाती। इसमें एनालिटिक्स, विज्ञापन या ट्रैकिंग का कोई टूल नहीं है, इसलिए कुकी बैनर भी नहीं दिखता।')],
@@ -114,7 +114,7 @@ const POLICIES = (() => {
       ['6. आपके कानूनी अधिकार', p('यह पॉलिसी भारतीय कानून से मिले आपके किसी अधिकार को कम नहीं करती। यदि कोटेशन या बिल पर रिफंड की खास शर्तें लिखी हों, तो उस ऑर्डर पर वही लागू होंगी।')]
     ]},
     grievance: { title: 'ग्राहक शिकायत निवारण पॉलिसी', parts: [
-      ['1. शिकायत कैसे करें', p(`${tel} पर कॉल या WhatsApp करें, या ${mail} पर विषय में “Grievance” लिखकर ईमेल करें। अपना नाम, फोन नंबर, ऑर्डर या बिल नंबर, क्या दिक्कत हुई, और फोटो या दस्तावेज़ भेजें।`)],
+      ['1. शिकायत कैसे करें', p(`${tel} पर कॉल या WhatsApp करें, या ${mail} पर विषय में “Grievance” लिखकर ईमेल करें। अपना नाम, फोन नंबर, ऑर्डर या बिल नंबर, क्या दिक्कत हुई, और फोटो या दस्तावेज़ भेजें। आप इस पते पर लिख या आ भी सकते हैं: 242, NH753, तिरोड़ा रोड, कुड़वा, गोंदिया, महाराष्ट्र 441614।`)],
       ['2. हम क्या करते हैं', ul('2 कार्य दिवस में बताते हैं कि आपकी शिकायत मिल गई है।', 'मामले की जाँच करते हैं और ज़रूरत हो तो आपसे और जानकारी लेते हैं।', '30 दिन में समाधान करने का प्रयास करते हैं। ज़्यादा समय लगे, तो कारण बताते हैं।')],
       ['3. यदि आप संतुष्ट न हों', p(`हमारे जवाब पर लिखें कि शिकायत अधिकारी इसकी दोबारा जाँच करें। ${mail} पर विषय में “Attention: Grievance Officer” लिखें।`)],
       ['4. ऑपरेटर या बैंक से जुड़ी शिकायत', p('नेटवर्क, कनेक्शन या बैंकिंग की दिक्कत के लिए ऑपरेटर या बैंक की अपनी शिकायत प्रक्रिया भी होती है। वहाँ कैसे संपर्क करें, यह हम बताएँगे।')],
@@ -134,7 +134,7 @@ const POLICIES = (() => {
       ['8. आमच्या जबाबदारीची मर्यादा', p('कायदा परवानगी देतो तिथपर्यंत, नफ्याच्या नुकसानीसारख्या अप्रत्यक्ष हानीसाठी, किंवा ऑपरेटर, बँक, उत्पादक किंवा सरकारी विभागामुळे झालेल्या बिघाड आणि उशिरासाठी आम्ही जबाबदार नाही. एखाद्या ऑर्डरसाठी आमची एकूण जबाबदारी तुम्ही त्या ऑर्डरसाठी दिलेल्या रकमेपुरती मर्यादित आहे. कायद्याने मर्यादित करता न येणारे तुमचे हक्क कायम राहतात.')],
       ['9. आमच्या नियंत्रणाबाहेरील घटना', p('नैसर्गिक आपत्ती, संप, नेटवर्क बंद पडणं, मालाचा तुटवडा किंवा सरकारी आदेश अशा घटनांमुळे उशीर झाला, तर तो अटींचा भंग मानला जाणार नाही.')],
       ['10. कायदा', p('या अटींना भारतीय कायदा लागू आहे. वाद भारतातील अधिकारक्षेत्र असलेल्या न्यायालयात जातील.')],
-      ['11. बदल आणि संपर्क', p(`आम्ही या अटी बदलू शकतो. ऑर्डरच्या वेळी या पेजवर असलेल्या अटी त्या ऑर्डरला लागू होतील. प्रश्न असल्यास संपर्क करा: ${mail} किंवा ${tel}.`)]
+      ['11. बदल आणि संपर्क', p(`आम्ही या अटी बदलू शकतो. ऑर्डरच्या वेळी या पेजवर असलेल्या अटी त्या ऑर्डरला लागू होतील. प्रश्न असल्यास संपर्क करा: ${mail} किंवा ${tel}. पत्ता: 242, NH753, तिरोडा रोड, कुडवा, गोंदिया, महाराष्ट्र 441614.`)]
     ]},
     privacy: { title: 'प्रायव्हसी पॉलिसी', parts: [
       ['1. ही पॉलिसी कशाबद्दल आहे', p('तुम्ही ही वेबसाइट पाहता, आमच्याशी संपर्क करता किंवा आमच्यासोबत व्यवसाय करता, तेव्हा कल्याण कम्युनिकेशन तुमची वैयक्तिक माहिती कशी हाताळतं, हे इथे सांगितलं आहे.')],
@@ -146,7 +146,7 @@ const POLICIES = (() => {
       ['7. सुरक्षा', p('वैयक्तिक माहिती मोजक्याच लोकांना पाहता येते आणि तिच्या सुरक्षेसाठी योग्य काळजी घेतली जाते. डेटा लीकचा तुमच्यावर परिणाम झाला, तर कायद्यानुसार तुम्हाला आणि संबंधित विभागाला कळवलं जाईल.')],
       ['8. तुमचे हक्क', p(`लागू भारतीय कायद्यानुसार, अंमलात आल्यावर डिजिटल वैयक्तिक डेटा संरक्षण अधिनियम, 2023 सह, तुम्ही तुमची माहिती पाहण्याची, दुरुस्त करण्याची किंवा काढून टाकण्याची मागणी करू शकता, संमती मागे घेऊ शकता किंवा तक्रार करू शकता. ${mail} वर लिहा. आधी तुमची ओळख तपासावी लागू शकते.`)],
       ['9. मुलं', p('आमच्या सेवा व्यवसाय आणि प्रौढांसाठी आहेत. आम्ही जाणूनबुजून 18 वर्षांखालील व्यक्तींची माहिती घेत नाही.')],
-      ['10. बदल आणि संपर्क', p(`आम्ही ही पॉलिसी बदलू शकतो आणि तेव्हा वरची तारीखही बदलेल. प्रायव्हसीबद्दल प्रश्न किंवा तक्रार असल्यास संपर्क करा: ${mail} किंवा ${tel}.`)]
+      ['10. बदल आणि संपर्क', p(`आम्ही ही पॉलिसी बदलू शकतो आणि तेव्हा वरची तारीखही बदलेल. प्रायव्हसीबद्दल प्रश्न किंवा तक्रार असल्यास संपर्क करा: ${mail} किंवा ${tel}. पत्ता: 242, NH753, तिरोडा रोड, कुडवा, गोंदिया, महाराष्ट्र 441614.`)]
     ]},
     cookies: { title: 'कुकी पॉलिसी', parts: [
       ['1. आम्ही कुकी वापरत नाही', p('ही वेबसाइट कोणतीही कुकी वापरत नाही. इथे अ‍ॅनालिटिक्स, जाहिरात किंवा ट्रॅकिंगचं कोणतंही टूल नाही, त्यामुळे कुकी बॅनरही दिसत नाही.')],
@@ -172,7 +172,7 @@ const POLICIES = (() => {
       ['6. तुमचे कायदेशीर हक्क', p('ही पॉलिसी भारतीय कायद्याने दिलेला तुमचा कोणताही हक्क कमी करत नाही. कोटेशन किंवा बिलावर रिफंडच्या खास अटी असतील, तर त्या ऑर्डरला त्याच लागू होतील.')]
     ]},
     grievance: { title: 'ग्राहक तक्रार निवारण पॉलिसी', parts: [
-      ['1. तक्रार कशी करायची', p(`${tel} वर कॉल किंवा WhatsApp करा, किंवा ${mail} वर विषयात “Grievance” लिहून ईमेल करा. तुमचं नाव, फोन नंबर, ऑर्डर किंवा बिल नंबर, काय अडचण आली, आणि फोटो किंवा कागदपत्रं पाठवा.`)],
+      ['1. तक्रार कशी करायची', p(`${tel} वर कॉल किंवा WhatsApp करा, किंवा ${mail} वर विषयात “Grievance” लिहून ईमेल करा. तुमचं नाव, फोन नंबर, ऑर्डर किंवा बिल नंबर, काय अडचण आली, आणि फोटो किंवा कागदपत्रं पाठवा. तुम्ही या पत्त्यावर लिहू किंवा येऊ शकता: 242, NH753, तिरोडा रोड, कुडवा, गोंदिया, महाराष्ट्र 441614.`)],
       ['2. आम्ही काय करतो', ul('तक्रार मिळाल्याचं 2 कामकाजाच्या दिवसांत कळवतो.', 'प्रकरण तपासतो आणि गरज असल्यास तुमच्याकडून आणखी माहिती घेतो.', '30 दिवसांत तोडगा काढण्याचा प्रयत्न करतो. जास्त वेळ लागणार असेल, तर कारण सांगतो.')],
       ['3. तुमचं समाधान झालं नाही तर', p(`आमच्या उत्तराला प्रतिसाद देऊन तक्रार अधिकाऱ्यांनी पुन्हा तपासावं असं सांगा. ${mail} वर विषयात “Attention: Grievance Officer” लिहा.`)],
       ['4. ऑपरेटर किंवा बँकेबद्दल तक्रार', p('नेटवर्क, कनेक्शन किंवा बँकिंगच्या अडचणीसाठी ऑपरेटर किंवा बँकेची स्वतःची तक्रार प्रक्रियाही असते. तिथे कसा संपर्क करायचा, हे आम्ही सांगू.')],

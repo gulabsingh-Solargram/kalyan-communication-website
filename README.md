@@ -13,4 +13,4 @@ Plain HTML, CSS and JavaScript, with no build step. GitHub Pages serves `main` a
 
 When you change text, change all three languages. Add `?lang=hi`, `?lang=mr` or `?lang=en` to a link to open that language.
 
-Not yet provided, so not shown: postal address, opening hours, Grievance Officer's name and exact refund periods.
+Not yet provided, so not shown: opening and closing times, Grievance Officer's name and exact refund periods.

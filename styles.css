@@ -83,6 +83,11 @@ symbol .f{fill:var(--yellow);stroke:none}symbol .w{fill:var(--white);stroke:none
 .num{display:block;font:800 clamp(52px,13vw,176px)/1.05 var(--display);text-decoration:none;white-space:nowrap;margin:6px 0 18px;letter-spacing:-.02em}
 .mail{font-weight:600;font-size:19px;padding:10px 6px;overflow-wrap:anywhere}
 
+.visit{display:grid;grid-template-columns:minmax(0,1.6fr) minmax(0,1fr);gap:24px 48px;margin-top:36px;padding-top:26px;border-top:3px solid var(--ink);font-size:19px}
+.visit h3{font-size:25px;margin-bottom:6px}
+.visit address{font-style:normal}
+.visit a{display:inline-block;padding:8px 0;font-weight:600}
+
 footer{background:var(--ink);color:var(--white);padding:48px var(--gut) 32px;display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.6fr);gap:28px 48px}
 footer ul{display:grid;grid-template-columns:1fr 1fr;gap:0 28px}
 footer li a{display:block;padding:9px 0}
@@ -120,7 +125,7 @@ form p{margin-top:14px;color:var(--soft)}
   .group h3{padding-top:0}
   .group ul{grid-template-columns:minmax(0,1fr)}
   .group a{padding:10px 0}
-  .tale,.trust,footer{grid-template-columns:minmax(0,1fr)}
+  .tale,.trust,.visit,footer{grid-template-columns:minmax(0,1fr)}
   .yr{grid-template-columns:minmax(0,1fr);gap:4px}
 }
 @media(max-width:560px){
