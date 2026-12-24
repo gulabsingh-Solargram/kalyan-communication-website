@@ -9,6 +9,7 @@ Plain HTML, CSS and JavaScript, with no build step. GitHub Pages serves `main` a
 - `details.js`: the information shown when a visitor opens a service, in all three languages
 - `styles.css`: colours, fonts and layout (main colours are at the top)
 - `script.js`: language switch, WhatsApp links, service and policy window and login window (visual only, nothing is stored or sent)
+- `enquiry/Code.gs`: Google Apps Script that saves form enquiries in a Google Sheet and emails them. Its web app address goes in `ENQUIRY_URL` in `script.js`
 - `fonts/`: Baloo 2 and Mukta, self-hosted under the SIL Open Font License
 - `share.jpg`: picture shown when the link is shared
 

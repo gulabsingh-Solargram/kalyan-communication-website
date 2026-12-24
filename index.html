@@ -239,6 +239,7 @@
 
 <!-- ===================== CONTACT ===================== -->
 <section class="band contact" id="contact">
+  <div>
   <h2 data-i="contactH">Talk to us</h2>
   <div class="ways">
     <a class="btn" href="tel:+919326170084"><svg aria-hidden="true"><use href="#i-call"/></svg><span data-i="call">Call</span></a>
@@ -249,6 +250,36 @@
     <div><h3 data-i="visitH">Visit us</h3><address data-i="addr">242, NH753, Tirora Road, Kudwa, Gondia, Maharashtra 441614</address><a href="https://www.google.com/maps/search/?api=1&amp;query=242%2C%20NH753%2C%20Tirora%20Road%2C%20Kudwa%2C%20Gondia%2C%20Maharashtra%20441614" target="_blank" rel="noopener" data-i="map">Open in Google Maps</a></div>
     <div><h3 data-i="openH">Opening hours</h3><p data-i="open">Monday to Saturday, 11 am to 8 pm. Closed on Sunday.</p></div>
   </div>
+  </div>
+  <!-- Enquiry form: script.js sends it to the Google Apps Script in enquiry/Code.gs -->
+  <form class="enq" id="enquiry" novalidate>
+    <h3 data-i="enqH">Send an enquiry</h3>
+    <p class="hint" data-i="enqP">Fields marked * are required.</p>
+    <label for="eName"><span data-i="fName">Your name</span> *</label>
+    <input id="eName" name="name" type="text" autocomplete="name" maxlength="80" aria-describedby="eNameErr">
+    <p class="err" id="eNameErr" data-i="xName" hidden>Please write your name.</p>
+    <label for="ePhone"><span data-i="fPhone">Mobile number</span> *</label>
+    <input id="ePhone" name="phone" type="tel" inputmode="tel" autocomplete="tel" maxlength="18" aria-describedby="ePhoneErr">
+    <p class="err" id="ePhoneErr" data-i="xPhone" hidden>Please write a 10-digit mobile number.</p>
+    <label for="eService"><span data-i="fService">Service you need</span> *</label>
+    <select id="eService" name="service" aria-describedby="eServiceErr"></select>
+    <p class="err" id="eServiceErr" data-i="xService" hidden>Please choose a service.</p>
+    <div class="two">
+      <div><label for="eEmail" data-i="fEmail">Email</label>
+        <input id="eEmail" name="email" type="email" autocomplete="email" maxlength="120" aria-describedby="eEmailErr">
+        <p class="err" id="eEmailErr" data-i="xEmail" hidden>Please check this email address.</p></div>
+      <div><label for="eCity" data-i="fCity">City or village</label>
+        <input id="eCity" name="city" type="text" autocomplete="address-level2" maxlength="80"></div>
+    </div>
+    <label for="eMessage" data-i="fMessage">Message</label>
+    <textarea id="eMessage" name="message" rows="3" maxlength="1000"></textarea>
+    <div class="trap" aria-hidden="true"><label for="eWebsite">Website</label><input id="eWebsite" name="website" type="text" tabindex="-1" autocomplete="off"></div>
+    <div class="agree"><input id="eConsent" type="checkbox" aria-describedby="eConsentErr">
+      <label for="eConsent" id="eConsentText"><span data-i="c1">I agree to be contacted by Kalyan Communication on call, WhatsApp, SMS, RCS message or email about my enquiry. I have read the</span> <a href="#terms" data-i="p1">Terms &amp; Conditions</a> <span data-i="c2">and the</span> <a href="#privacy" data-i="p2">Privacy Policy</a><span data-i="c3">.</span></label></div>
+    <p class="err" id="eConsentErr" data-i="xConsent" hidden>Please tick this box so that we can contact you.</p>
+    <button class="btn" id="eSend" type="submit" data-i="send">Send enquiry</button>
+    <p class="result" id="eResult" role="status" tabindex="-1" hidden></p>
+  </form>
 </section>
 </main>
 

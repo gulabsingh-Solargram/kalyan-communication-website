@@ -88,13 +88,29 @@ symbol .f{fill:var(--yellow);stroke:none}symbol .w{fill:var(--white);stroke:none
 .trust h3{font-size:25px;margin-bottom:8px}
 .trust a{color:var(--blue);font-weight:600}
 
-.contact{background:var(--yellow)}
+.contact{background:var(--yellow);display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.15fr);gap:40px clamp(32px,5vw,80px);align-items:start}
 .contact h2{margin-bottom:22px}
 
-.visit{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.3fr) minmax(0,1fr);gap:24px 48px;margin-top:36px;padding-top:26px;border-top:3px solid var(--ink);font-size:19px}
+.visit{display:grid;gap:24px;margin-top:36px;padding-top:26px;border-top:3px solid var(--ink);font-size:19px}
 .visit h3{font-size:25px;margin-bottom:6px}
 .visit address{font-style:normal}
 .visit a{display:inline-block;padding:7px 0;overflow-wrap:anywhere}
+
+.enq{background:var(--white);border-radius:18px;padding:clamp(20px,2.600vw,36px)}
+.enq h3{font-size:30px}
+.enq .hint{margin:4px 0 18px}
+.enq .two{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:0 16px}
+.enq .err{margin:-10px 0 14px;color:#b3220f;font-weight:600;font-size:16px}
+.enq [aria-invalid=true]{border-color:#b3220f}
+.enq .agree{display:flex;gap:12px;margin:4px 0 18px}
+.enq .agree input{width:24px;height:24px;flex:none;margin:2px 0 0;accent-color:var(--blue)}
+.enq .agree label{font-weight:400;font-size:16px;line-height:1.5}
+.enq .agree a{color:var(--blue);font-weight:600}
+.enq .agree+.err{margin-top:-8px}
+.enq .btn:disabled{opacity:.6;cursor:default}
+.enq .result{color:#14532d;font-weight:600;outline:0}
+.enq .result.bad{color:#b3220f}
+.trap{position:absolute;left:-9999px;width:1px;height:1px;overflow:hidden}
 
 footer{background:var(--ink);color:var(--white);padding:48px var(--gut) 32px;display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.6fr);gap:28px 48px}
 footer ul{display:grid;grid-template-columns:1fr 1fr;gap:0 28px}
@@ -115,11 +131,14 @@ dialog::backdrop{background:rgb(27 21 56/.65)}
 .dbody ul{list-style:disc;padding-left:22px}
 .dbody a{color:var(--blue);overflow-wrap:anywhere}
 .dbody .btn{color:var(--white)}
+.dbody .btn.alt{color:var(--ink);box-shadow:inset 0 0 0 2px var(--ink)}
+.dbody .btn.alt:hover{color:var(--white)}
 .dbody .cta{margin-top:24px}
 .dbody .intro{font-size:19px}
 .date{color:var(--soft)}
 form label{display:block;font-weight:600;margin:0 0 4px}
-form input{width:100%;height:50px;font:17px var(--body);color:var(--ink);background:var(--white);border:2px solid var(--ink);border-radius:10px;padding:0 14px;margin-bottom:16px}
+form :is(input,select,textarea){width:100%;height:50px;font:17px var(--body);color:var(--ink);background:var(--white);border:2px solid var(--ink);border-radius:10px;padding:0 14px;margin-bottom:16px}
+form textarea{height:auto;padding-block:10px;resize:vertical;line-height:1.5}
 form .btn{width:100%}
 form p{margin-top:14px;color:var(--soft)}
 #notice{color:#b3220f;font-weight:600}
@@ -137,7 +156,7 @@ form p{margin-top:14px;color:var(--soft)}
   .group ul{grid-template-columns:minmax(0,1fr)}
   .group a{padding:10px 0}
   .soft ul{grid-template-columns:repeat(2,minmax(0,1fr));gap:10px 20px}
-  .tale,.trust,.visit,footer{grid-template-columns:minmax(0,1fr)}
+  .tale,.trust,.contact,footer{grid-template-columns:minmax(0,1fr)}
   .yr{grid-template-columns:minmax(0,1fr);gap:4px}
 }
 @media(max-width:560px){
@@ -147,6 +166,7 @@ form p{margin-top:14px;color:var(--soft)}
   .langs{order:3;width:100%}
   .langs button{flex:1}
   .cta .btn{width:100%}
+  .enq .two{grid-template-columns:minmax(0,1fr)}
   .bar{grid-template-columns:1fr 1fr}
   footer ul{grid-template-columns:minmax(0,1fr)}
 }
