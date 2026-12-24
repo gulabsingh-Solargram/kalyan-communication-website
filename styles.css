@@ -34,8 +34,8 @@ nav{display:flex;gap:4px}
 nav a{padding:10px;text-decoration:none;font-weight:600;white-space:nowrap}
 nav a:hover{text-decoration:underline;text-underline-offset:5px}
 .langs{display:flex;background:var(--white);border-radius:24px;padding:3px}
-.langs button{border:0;background:none;border-radius:21px;min-height:40px;padding:0 13px;font-weight:600;line-height:1}
-.langs [aria-pressed=true]{background:var(--ink);color:var(--white)}
+.langs a{display:flex;align-items:center;justify-content:center;border-radius:21px;min-height:40px;padding:0 13px;font-weight:600;line-height:1;text-decoration:none}
+.langs [aria-current]{background:var(--ink);color:var(--white)}
 .login{border:2px solid var(--ink);background:none;border-radius:24px;min-height:44px;padding:0 18px;font-weight:600;white-space:nowrap}
 .login:hover{background:var(--ink);color:var(--white)}
 
@@ -63,7 +63,7 @@ nav a:hover{text-decoration:underline;text-underline-offset:5px}
 .group a:hover span span{color:var(--ink)}
 .ic{width:52px;height:52px;flex:none;fill:none;stroke:var(--ink);stroke-width:2.500;stroke-linejoin:round;stroke-linecap:round}
 .ic .f{fill:var(--yellow);stroke:none}.ic .w{fill:var(--white);stroke:none}
-symbol .f{fill:var(--yellow);stroke:none}symbol .w{fill:var(--white);stroke:none}
+symbol .f{fill:var(--tint,var(--yellow));stroke:none}symbol .w{fill:var(--white);stroke:none}
 
 .soft{border-top:0;background:var(--yellow);margin-inline:calc(-1*var(--gut));padding:38px var(--gut) 42px}
 .soft+.group{border-top:0}
@@ -124,6 +124,30 @@ form .btn{width:100%}
 form p{margin-top:14px;color:var(--soft)}
 #notice{color:#b3220f;font-weight:600}
 
+/* Service pages (made by tools/build.js) */
+.top{background:var(--yellow);padding:clamp(20px,2.4vw,34px) var(--gut) clamp(40px,5vw,72px);display:grid;grid-template-columns:minmax(0,1fr) auto;gap:28px 64px;align-items:center}
+.top .crumbs{grid-column:1/-1;display:block}
+.crumbs ol{margin:0;padding:0;list-style:none;display:flex;flex-wrap:wrap;align-items:center;gap:0 10px}
+.crumbs li+li::before{content:"/";margin-right:10px}
+.crumbs a{display:inline-block;padding:8px 0}
+.top .intro{font-size:clamp(19px,1.7vw,23px);line-height:1.5;margin:18px 0 28px;max-width:34em}
+.top .ic{width:clamp(150px,20vw,270px);height:auto;aspect-ratio:1;stroke-width:1.500;--tint:var(--white)}
+.top .word{font:800 clamp(64px,11vw,170px)/1 var(--display);color:var(--white);white-space:nowrap}
+.facts{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:36px 64px}
+.facts h2,.ask h2,.more h2{font-size:clamp(26px,2.6vw,34px);margin-bottom:14px}
+.facts ul{list-style:disc;padding-left:22px}
+.facts :is(p,li){font-size:19px;max-width:34em}
+.facts li+li{margin-top:8px}
+.facts a{color:var(--blue)}
+.ask{background:var(--blue);color:var(--white)}
+.ask div{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:28px 64px}
+.ask h2{margin-bottom:24px}
+.ask h3{font-size:23px;margin-bottom:8px}
+.ask p{max-width:36em}
+.more .group{grid-template-columns:minmax(0,1fr);border:0;padding:0}
+.more .every{display:inline-block;margin-top:18px;padding:10px 0;color:var(--blue);font-weight:600}
+.contact .reach{font-size:19px;max-width:38em;margin-bottom:22px}
+
 @media(max-width:1080px){
   header{flex-wrap:wrap}
   nav{order:4;display:none}
@@ -137,6 +161,7 @@ form p{margin-top:14px;color:var(--soft)}
   .group ul{grid-template-columns:minmax(0,1fr)}
   .group a{padding:10px 0}
   .soft ul{grid-template-columns:repeat(2,minmax(0,1fr));gap:10px 20px}
+  .facts,.ask div{grid-template-columns:minmax(0,1fr)}
   .tale,.trust,.visit,footer{grid-template-columns:minmax(0,1fr)}
   .yr{grid-template-columns:minmax(0,1fr);gap:4px}
 }
@@ -145,8 +170,12 @@ form p{margin-top:14px;color:var(--soft)}
   html{scroll-padding-top:12px}
   .brand{font-size:22px}
   .langs{order:3;width:100%}
-  .langs button{flex:1}
+  .langs a{flex:1}
   .cta .btn{width:100%}
+  .top{grid-template-columns:minmax(0,1fr)}
+  .top .ic{width:120px;order:-1}
+  .crumbs{order:-2}
+  .top .word{display:none}
   .bar{grid-template-columns:1fr 1fr}
   footer ul{grid-template-columns:minmax(0,1fr)}
 }

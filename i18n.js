@@ -2,12 +2,16 @@
    Keys match the data-i attributes in index.html. */
 const I18N = {
   en: {
+    full: 'Read the full page', faq: 'Questions people ask', more: 'More in {g}', every: 'See all services',
+    reach: 'We take enquiries from all over India by phone and email. We are based in Gondia, Maharashtra.',
     close: 'Close', what: 'What it offers', tell: 'When you contact us, tell us',
     updated: 'Last updated: 24 December 2026',
     askAny: 'Hello Kalyan Communication, I would like some information.'
   },
   hi: {
     writeH: 'फोन और ईमेल', visitH: 'हमारा पता', addr: '242, NH753, तिरोड़ा रोड, कुड़वा, गोंदिया, महाराष्ट्र 441614', map: 'Google Maps में खोलें', openH: 'खुलने का समय', open: 'सोमवार से शनिवार, सुबह 11 से रात 8 बजे तक। रविवार को बंद।',
+    full: 'पूरा पेज पढ़ें', faq: 'लोग ये सवाल पूछते हैं', more: '{g} की और सेवाएँ', every: 'सभी सेवाएँ देखें',
+    reach: 'पूरे भारत से फोन और ईमेल पर पूछताछ कर सकते हैं। हम गोंदिया, महाराष्ट्र से काम करते हैं।',
     close: 'बंद करें',
     updated: 'आखिरी बदलाव: 24 दिसंबर 2026',
     askAny: 'नमस्ते कल्याण कम्युनिकेशन, मुझे कुछ जानकारी चाहिए।',
@@ -63,6 +67,8 @@ const I18N = {
   },
   mr: {
     writeH: 'फोन आणि ईमेल', visitH: 'आमचा पत्ता', addr: '242, NH753, तिरोडा रोड, कुडवा, गोंदिया, महाराष्ट्र 441614', map: 'Google Maps मध्ये उघडा', openH: 'उघडण्याची वेळ', open: 'सोमवार ते शनिवार, सकाळी 11 ते रात्री 8. रविवारी बंद.',
+    full: 'संपूर्ण पेज वाचा', faq: 'लोक हे प्रश्न विचारतात', more: '{g} मधील आणखी सेवा', every: 'सर्व सेवा पाहा',
+    reach: 'संपूर्ण भारतातून फोन आणि ईमेलवर चौकशी करू शकता. आम्ही गोंदिया, महाराष्ट्र इथून काम करतो.',
     close: 'बंद करा',
     updated: 'शेवटचा बदल: 24 डिसेंबर 2026',
     askAny: 'नमस्कार कल्याण कम्युनिकेशन, मला काही माहिती हवी आहे.',
