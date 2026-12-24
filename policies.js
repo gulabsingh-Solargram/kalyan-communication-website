@@ -8,12 +8,12 @@ const POLICIES = (() => {
 
   const en = {
     terms: { title: 'Terms & Conditions', parts: [
-      ['1. About these terms', p('These terms apply when you use this website or buy from Kalyan Communication (“we”, “us”). We work wholesale, with shops, dealers and other businesses. If you order for a business, you confirm that you are allowed to do so.')],
-      ['2. Prices and orders', ul('This website gives general information. It is not a price list or an offer to sell.', 'We confirm price, minimum quantity, taxes, delivery and payment terms for each order. An order is final only when we accept it.', 'If the terms written on a quotation, order confirmation or invoice differ from these terms, the terms on that document apply.')],
+      ['1. About these terms', p('These terms apply when you use this website or buy from Kalyan Communication (“we”, “us”). If you order for a business, you confirm that you are allowed to do so.')],
+      ['2. Prices and orders', ul('This website gives general information. It is not a price list or an offer to sell.', 'We confirm price, quantity, taxes, delivery and payment terms for each order. An order is final only when we accept it.', 'If the terms written on a quotation, order confirmation or invoice differ from these terms, the terms on that document apply.')],
       ['3. Services from other companies', p('SIM, recharge, broadband and fintech services are provided through telecom operators, banks and other licensed companies. Their terms, charges, identity checks (KYC) and approvals also apply, and they decide on activation and service quality.')],
       ['4. Goods and warranty', p('Please check goods when you receive them and tell us quickly about any shortage, damage or wrong item. Warranty on handsets, accessories, gadgets and solar equipment is the manufacturer’s warranty, unless we give you another warranty in writing.')],
       ['5. Digital and solar projects', p('The scope, timeline, payment stages and support for websites, marketing and solar projects are set out in a written quotation. Timelines can change because of approvals, site conditions or information we are waiting for from you.')],
-      ['6. Your responsibilities', ul('Give correct business, contact and identity details.', 'Follow the law when you resell goods or services, including the KYC rules for SIM and fintech services.', 'Do not misuse this website or try to disrupt it.')],
+      ['6. Your responsibilities', ul('Give correct contact and identity details.', 'Follow the law when you use our goods and services, including the KYC rules for SIM and fintech services.', 'Do not misuse this website or try to disrupt it.')],
       ['7. Website content', p('The text and design of this website belong to Kalyan Communication or are used with permission. Brand names of other companies belong to their owners.')],
       ['8. Limits on our liability', p('As far as the law allows, we are not responsible for indirect loss, such as lost profit, or for faults and delays caused by operators, banks, manufacturers or government bodies. Our total liability for an order is limited to the amount you paid us for it. Nothing here removes a right that the law does not allow us to limit.')],
       ['9. Events outside our control', p('We are not in breach if an order is delayed by events we cannot reasonably control, such as natural disasters, strikes, network failure, supply shortage or government orders.')],
@@ -21,15 +21,15 @@ const POLICIES = (() => {
       ['11. Changes and contact', p(`We may update these terms. The version on this page when you order applies to that order. Questions: ${mail} or ${tel}. Address: 242, NH753, Tirora Road, Kudwa, Gondia, Maharashtra 441614.`)]
     ]},
     privacy: { title: 'Privacy Policy', parts: [
-      ['1. What this covers', p('This policy explains how Kalyan Communication handles personal data when you visit this website, contact us or do business with us.')],
-      ['2. Data we collect', ul('<b>When you contact us:</b> your name, phone number, email, business name and what you write or tell us.', '<b>When you order:</b> billing and delivery details, and payment records.', '<b>When a service requires it:</b> identity or business documents, for example for SIM, broadband, fintech or solar paperwork.', '<b>When you visit this website:</b> our hosting provider, GitHub Pages, may log technical data such as your IP address for security.')],
+      ['1. What this covers', p('This policy explains how Kalyan Communication handles personal data when you visit this website, contact us or buy from us.')],
+      ['2. Data we collect', ul('<b>When you contact us:</b> your name, phone number, email and what you write or tell us.', '<b>When you order:</b> billing and delivery details, and payment records.', '<b>When a service requires it:</b> identity or other documents, for example for SIM, broadband, fintech or solar paperwork.', '<b>When you visit this website:</b> our hosting provider, GitHub Pages, may log technical data such as your IP address for security.')],
       ['3. The login window', p('Customer login has not started yet. Anything typed in the login window is not stored or sent.')],
       ['4. How we use data', ul('To reply to you and prepare quotations.', 'To supply orders, issue invoices and give support.', 'To meet legal, tax and KYC duties.', 'To send offers, only if you have agreed. You can stop them at any time.')],
       ['5. Who we share it with', p('We do not sell personal data. We share only what is needed with telecom operators, banks, manufacturers, delivery and service partners who help complete your request, and with authorities when the law requires it. If you contact us on WhatsApp, WhatsApp’s own privacy policy also applies.')],
       ['6. How long we keep it', p('We keep data for as long as we need it for your enquiry, order, warranty or support, and for any longer period that tax or other laws require. After that we delete it.')],
       ['7. Security', p('We limit access to personal data and take reasonable steps to protect it. If a data breach affects you, we will inform you and the authorities as the law requires.')],
       ['8. Your rights', p(`Under applicable Indian law, including the Digital Personal Data Protection Act, 2023 as it comes into force, you can ask to see, correct or delete your data, withdraw your consent, or raise a complaint. Write to ${mail}. We may need to confirm your identity first.`)],
-      ['9. Children', p('Our services are for businesses and adults. We do not knowingly collect data from anyone under 18.')],
+      ['9. Children', p('Our services are for adults. We do not knowingly collect data from anyone under 18.')],
       ['10. Changes and contact', p(`We may update this policy and will change the date at the top. For privacy questions or complaints, contact ${mail} or ${tel}. Address: 242, NH753, Tirora Road, Kudwa, Gondia, Maharashtra 441614.`)]
     ]},
     cookies: { title: 'Cookie Policy', parts: [
@@ -66,12 +66,12 @@ const POLICIES = (() => {
 
   const hi = {
     terms: { title: 'नियम और शर्तें', parts: [
-      ['1. इन शर्तों के बारे में', p('जब आप यह वेबसाइट इस्तेमाल करते हैं या कल्याण कम्युनिकेशन (“हम”) से खरीदते हैं, तो ये शर्तें लागू होती हैं। हम दुकानों, डीलरों और अन्य व्यवसायों के साथ होलसेल में काम करते हैं। यदि आप किसी व्यवसाय के लिए ऑर्डर देते हैं, तो आप पुष्टि करते हैं कि आपको इसका अधिकार है।')],
-      ['2. दाम और ऑर्डर', ul('इस वेबसाइट पर सामान्य जानकारी है। यह रेट लिस्ट या बिक्री का प्रस्ताव नहीं है।', 'हर ऑर्डर के लिए दाम, न्यूनतम मात्रा, टैक्स, डिलीवरी और भुगतान की शर्तें हम बताते हैं। हमारे स्वीकार करने पर ही ऑर्डर पक्का होता है।', 'यदि कोटेशन, ऑर्डर की पुष्टि या बिल पर लिखी शर्तें इनसे अलग हों, तो उस दस्तावेज़ की शर्तें लागू होंगी।')],
+      ['1. इन शर्तों के बारे में', p('जब आप यह वेबसाइट इस्तेमाल करते हैं या कल्याण कम्युनिकेशन (“हम”) से खरीदते हैं, तो ये शर्तें लागू होती हैं। यदि आप किसी व्यवसाय के लिए ऑर्डर देते हैं, तो आप पुष्टि करते हैं कि आपको इसका अधिकार है।')],
+      ['2. दाम और ऑर्डर', ul('इस वेबसाइट पर सामान्य जानकारी है। यह रेट लिस्ट या बिक्री का प्रस्ताव नहीं है।', 'हर ऑर्डर के लिए दाम, मात्रा, टैक्स, डिलीवरी और भुगतान की शर्तें हम बताते हैं। हमारे स्वीकार करने पर ही ऑर्डर पक्का होता है।', 'यदि कोटेशन, ऑर्डर की पुष्टि या बिल पर लिखी शर्तें इनसे अलग हों, तो उस दस्तावेज़ की शर्तें लागू होंगी।')],
       ['3. दूसरी कंपनियों की सेवाएँ', p('सिम, रिचार्ज, ब्रॉडबैंड और फिनटेक सेवाएँ टेलीकॉम ऑपरेटरों, बैंकों और अन्य लाइसेंसधारी कंपनियों के माध्यम से दी जाती हैं। उनकी शर्तें, शुल्क, पहचान की जाँच (KYC) और मंज़ूरी भी लागू होती है। एक्टिवेशन और सेवा की गुणवत्ता वही तय करते हैं।')],
       ['4. सामान और वारंटी', p('सामान मिलते ही जाँच लें और कमी, टूट-फूट या गलत सामान की सूचना जल्दी दें। हैंडसेट, एक्सेसरीज़, गैजेट और सोलर उपकरण पर निर्माता की वारंटी होती है, जब तक हम लिखित में कोई और वारंटी न दें।')],
       ['5. डिजिटल और सोलर प्रोजेक्ट', p('वेबसाइट, मार्केटिंग और सोलर प्रोजेक्ट का काम, समय, भुगतान के चरण और सपोर्ट लिखित कोटेशन में तय होते हैं। मंज़ूरी, साइट की स्थिति या आपसे मिलने वाली जानकारी के कारण समय बदल सकता है।')],
-      ['6. आपकी ज़िम्मेदारियाँ', ul('व्यवसाय, संपर्क और पहचान की सही जानकारी दें।', 'सामान या सेवा आगे बेचते समय कानून का पालन करें, सिम और फिनटेक के KYC नियम भी।', 'वेबसाइट का गलत इस्तेमाल न करें और उसे बाधित करने की कोशिश न करें।')],
+      ['6. आपकी ज़िम्मेदारियाँ', ul('संपर्क और पहचान की सही जानकारी दें।', 'हमारे सामान और सेवाओं का इस्तेमाल कानून के अनुसार करें, सिम और फिनटेक के KYC नियम भी।', 'वेबसाइट का गलत इस्तेमाल न करें और उसे बाधित करने की कोशिश न करें।')],
       ['7. वेबसाइट की सामग्री', p('इस वेबसाइट का लेखन और डिज़ाइन कल्याण कम्युनिकेशन का है या अनुमति से इस्तेमाल किया गया है। दूसरी कंपनियों के ब्रांड नाम उनके मालिकों के हैं।')],
       ['8. हमारी ज़िम्मेदारी की सीमा', p('कानून जहाँ तक अनुमति देता है, हम मुनाफे के नुकसान जैसी अप्रत्यक्ष हानि के लिए, या ऑपरेटर, बैंक, निर्माता या सरकारी विभाग के कारण हुई खराबी और देरी के लिए ज़िम्मेदार नहीं हैं। किसी ऑर्डर पर हमारी कुल ज़िम्मेदारी उस ऑर्डर के लिए आपके द्वारा दी गई रकम तक सीमित है। जिस अधिकार को कानून सीमित नहीं करने देता, वह बना रहता है।')],
       ['9. हमारे नियंत्रण से बाहर की घटनाएँ', p('प्राकृतिक आपदा, हड़ताल, नेटवर्क बंद होने, सप्लाई की कमी या सरकारी आदेश जैसी घटनाओं से देरी हो, तो इसे शर्तों का उल्लंघन नहीं माना जाएगा।')],
@@ -79,15 +79,15 @@ const POLICIES = (() => {
       ['11. बदलाव और संपर्क', p(`हम ये शर्तें बदल सकते हैं। ऑर्डर के समय इस पेज पर जो शर्तें हों, वही उस ऑर्डर पर लागू होंगी। सवाल हो तो संपर्क करें: ${mail} या ${tel}। पता: 242, NH753, तिरोड़ा रोड, कुड़वा, गोंदिया, महाराष्ट्र 441614।`)]
     ]},
     privacy: { title: 'प्राइवेसी पॉलिसी', parts: [
-      ['1. यह पॉलिसी किस बारे में है', p('जब आप यह वेबसाइट देखते हैं, हमसे संपर्क करते हैं या हमारे साथ व्यवसाय करते हैं, तब कल्याण कम्युनिकेशन आपकी निजी जानकारी को कैसे संभालता है, यह यहाँ बताया गया है।')],
-      ['2. हम कौन-सी जानकारी लेते हैं', ul('<b>संपर्क करने पर:</b> आपका नाम, फोन नंबर, ईमेल, व्यवसाय का नाम और आपकी बताई बातें।', '<b>ऑर्डर देने पर:</b> बिल और डिलीवरी की जानकारी, और भुगतान का रिकॉर्ड।', '<b>जब सेवा के लिए ज़रूरी हो:</b> पहचान या व्यवसाय के दस्तावेज़, जैसे सिम, ब्रॉडबैंड, फिनटेक या सोलर के कागज़ात के लिए।', '<b>वेबसाइट देखने पर:</b> हमारी होस्टिंग सेवा GitHub Pages सुरक्षा के लिए IP एड्रेस जैसी तकनीकी जानकारी दर्ज कर सकती है।')],
+      ['1. यह पॉलिसी किस बारे में है', p('जब आप यह वेबसाइट देखते हैं, हमसे संपर्क करते हैं या हमसे खरीदते हैं, तब कल्याण कम्युनिकेशन आपकी निजी जानकारी को कैसे संभालता है, यह यहाँ बताया गया है।')],
+      ['2. हम कौन-सी जानकारी लेते हैं', ul('<b>संपर्क करने पर:</b> आपका नाम, फोन नंबर, ईमेल और आपकी बताई बातें।', '<b>ऑर्डर देने पर:</b> बिल और डिलीवरी की जानकारी, और भुगतान का रिकॉर्ड।', '<b>जब सेवा के लिए ज़रूरी हो:</b> पहचान या अन्य दस्तावेज़, जैसे सिम, ब्रॉडबैंड, फिनटेक या सोलर के कागज़ात के लिए।', '<b>वेबसाइट देखने पर:</b> हमारी होस्टिंग सेवा GitHub Pages सुरक्षा के लिए IP एड्रेस जैसी तकनीकी जानकारी दर्ज कर सकती है।')],
       ['3. लॉगिन विंडो', p('ग्राहक लॉगिन अभी शुरू नहीं हुआ है। लॉगिन विंडो में लिखी कोई भी चीज़ न सेव होती है, न भेजी जाती है।')],
       ['4. जानकारी का उपयोग', ul('आपको जवाब देने और कोटेशन बनाने के लिए।', 'ऑर्डर पूरा करने, बिल देने और सपोर्ट के लिए।', 'कानून, टैक्स और KYC के नियम पूरे करने के लिए।', 'ऑफर भेजने के लिए, केवल आपकी सहमति होने पर। आप इन्हें कभी भी बंद करवा सकते हैं।')],
       ['5. जानकारी किसे दी जाती है', p('हम निजी जानकारी नहीं बेचते। आपका काम पूरा करने के लिए टेलीकॉम ऑपरेटर, बैंक, निर्माता, डिलीवरी और सर्विस पार्टनर को केवल ज़रूरी जानकारी दी जाती है, और कानून माँगे तो सरकारी विभागों को। WhatsApp पर संपर्क करने पर WhatsApp की अपनी प्राइवेसी पॉलिसी भी लागू होती है।')],
       ['6. जानकारी कब तक रखी जाती है', p('पूछताछ, ऑर्डर, वारंटी या सपोर्ट के लिए जब तक ज़रूरत हो, और टैक्स या अन्य कानून जितना समय माँगे, तब तक हम जानकारी रखते हैं। उसके बाद उसे हटा देते हैं।')],
       ['7. सुरक्षा', p('निजी जानकारी तक पहुँच सीमित रखी जाती है और उसकी सुरक्षा के लिए उचित कदम उठाए जाते हैं। यदि डेटा लीक का असर आप पर पड़ता है, तो कानून के अनुसार आपको और संबंधित विभाग को सूचना दी जाएगी।')],
       ['8. आपके अधिकार', p(`लागू भारतीय कानून के तहत, जिसमें लागू होने पर डिजिटल व्यक्तिगत डेटा संरक्षण अधिनियम, 2023 भी शामिल है, आप अपनी जानकारी देखने, सुधारने या हटाने, सहमति वापस लेने या शिकायत करने को कह सकते हैं। ${mail} पर लिखें। पहले आपकी पहचान की पुष्टि ज़रूरी हो सकती है।`)],
-      ['9. बच्चे', p('हमारी सेवाएँ व्यवसायों और वयस्कों के लिए हैं। हम जानबूझकर 18 साल से कम उम्र वालों की जानकारी नहीं लेते।')],
+      ['9. बच्चे', p('हमारी सेवाएँ वयस्कों के लिए हैं। हम जानबूझकर 18 साल से कम उम्र वालों की जानकारी नहीं लेते।')],
       ['10. बदलाव और संपर्क', p(`हम यह पॉलिसी बदल सकते हैं और तब ऊपर की तारीख भी बदलेगी। प्राइवेसी से जुड़े सवाल या शिकायत के लिए संपर्क करें: ${mail} या ${tel}। पता: 242, NH753, तिरोड़ा रोड, कुड़वा, गोंदिया, महाराष्ट्र 441614।`)]
     ]},
     cookies: { title: 'कुकी पॉलिसी', parts: [
@@ -124,12 +124,12 @@ const POLICIES = (() => {
 
   const mr = {
     terms: { title: 'नियम आणि अटी', parts: [
-      ['1. या अटींबद्दल', p('तुम्ही ही वेबसाइट वापरता किंवा कल्याण कम्युनिकेशनकडून (“आम्ही”) खरेदी करता, तेव्हा या अटी लागू होतात. आम्ही दुकानं, डीलर आणि इतर व्यवसायांसोबत होलसेलमध्ये काम करतो. तुम्ही एखाद्या व्यवसायासाठी ऑर्डर देत असाल, तर तुम्हाला तसा अधिकार असल्याची पुष्टी तुम्ही करता.')],
-      ['2. दर आणि ऑर्डर', ul('या वेबसाइटवर सर्वसाधारण माहिती आहे. ही दरसूची किंवा विक्रीचा प्रस्ताव नाही.', 'प्रत्येक ऑर्डरसाठी दर, किमान प्रमाण, कर, डिलिव्हरी आणि पेमेंटच्या अटी आम्ही सांगतो. आम्ही स्वीकारल्यावरच ऑर्डर पक्की होते.', 'कोटेशन, ऑर्डरची पुष्टी किंवा बिलावरील अटी यांपेक्षा वेगळ्या असतील, तर त्या कागदपत्रावरील अटी लागू होतील.')],
+      ['1. या अटींबद्दल', p('तुम्ही ही वेबसाइट वापरता किंवा कल्याण कम्युनिकेशनकडून (“आम्ही”) खरेदी करता, तेव्हा या अटी लागू होतात. तुम्ही एखाद्या व्यवसायासाठी ऑर्डर देत असाल, तर तुम्हाला तसा अधिकार असल्याची पुष्टी तुम्ही करता.')],
+      ['2. दर आणि ऑर्डर', ul('या वेबसाइटवर सर्वसाधारण माहिती आहे. ही दरसूची किंवा विक्रीचा प्रस्ताव नाही.', 'प्रत्येक ऑर्डरसाठी दर, प्रमाण, कर, डिलिव्हरी आणि पेमेंटच्या अटी आम्ही सांगतो. आम्ही स्वीकारल्यावरच ऑर्डर पक्की होते.', 'कोटेशन, ऑर्डरची पुष्टी किंवा बिलावरील अटी यांपेक्षा वेगळ्या असतील, तर त्या कागदपत्रावरील अटी लागू होतील.')],
       ['3. इतर कंपन्यांच्या सेवा', p('सिम, रिचार्ज, ब्रॉडबँड आणि फिनटेक सेवा टेलिकॉम ऑपरेटर, बँका आणि इतर परवानाधारक कंपन्यांमार्फत दिल्या जातात. त्यांच्या अटी, शुल्क, ओळख तपासणी (KYC) आणि मंजुरीही लागू होते. अ‍ॅक्टिव्हेशन आणि सेवेची गुणवत्ता तेच ठरवतात.')],
       ['4. माल आणि वॉरंटी', p('माल मिळाल्यावर लगेच तपासा आणि कमी, खराब किंवा चुकीचा माल असेल तर लवकर कळवा. हँडसेट, अ‍ॅक्सेसरीज, गॅझेट आणि सोलर उपकरणांवर उत्पादकाची वॉरंटी असते, आम्ही लेखी वेगळी वॉरंटी दिली नसेल तर.')],
       ['5. डिजिटल आणि सोलर प्रोजेक्ट', p('वेबसाइट, मार्केटिंग आणि सोलर प्रोजेक्टचं काम, वेळ, पेमेंटचे टप्पे आणि सपोर्ट लेखी कोटेशनमध्ये ठरतात. मंजुरी, साइटची स्थिती किंवा तुमच्याकडून येणाऱ्या माहितीमुळे वेळ बदलू शकते.')],
-      ['6. तुमच्या जबाबदाऱ्या', ul('व्यवसाय, संपर्क आणि ओळखीची बरोबर माहिती द्या.', 'माल किंवा सेवा पुढे विकताना कायद्याचं पालन करा, सिम आणि फिनटेकच्या KYC नियमांसह.', 'वेबसाइटचा गैरवापर करू नका किंवा ती बंद पाडण्याचा प्रयत्न करू नका.')],
+      ['6. तुमच्या जबाबदाऱ्या', ul('संपर्क आणि ओळखीची बरोबर माहिती द्या.', 'आमचा माल आणि सेवा कायद्यानुसार वापरा, सिम आणि फिनटेकच्या KYC नियमांसह.', 'वेबसाइटचा गैरवापर करू नका किंवा ती बंद पाडण्याचा प्रयत्न करू नका.')],
       ['7. वेबसाइटवरील मजकूर', p('या वेबसाइटचा मजकूर आणि डिझाइन कल्याण कम्युनिकेशनचं आहे किंवा परवानगीने वापरलं आहे. इतर कंपन्यांची ब्रँड नावं त्यांच्या मालकांची आहेत.')],
       ['8. आमच्या जबाबदारीची मर्यादा', p('कायदा परवानगी देतो तिथपर्यंत, नफ्याच्या नुकसानीसारख्या अप्रत्यक्ष हानीसाठी, किंवा ऑपरेटर, बँक, उत्पादक किंवा सरकारी विभागामुळे झालेल्या बिघाड आणि उशिरासाठी आम्ही जबाबदार नाही. एखाद्या ऑर्डरसाठी आमची एकूण जबाबदारी तुम्ही त्या ऑर्डरसाठी दिलेल्या रकमेपुरती मर्यादित आहे. कायद्याने मर्यादित करता न येणारे तुमचे हक्क कायम राहतात.')],
       ['9. आमच्या नियंत्रणाबाहेरील घटना', p('नैसर्गिक आपत्ती, संप, नेटवर्क बंद पडणं, मालाचा तुटवडा किंवा सरकारी आदेश अशा घटनांमुळे उशीर झाला, तर तो अटींचा भंग मानला जाणार नाही.')],
@@ -137,15 +137,15 @@ const POLICIES = (() => {
       ['11. बदल आणि संपर्क', p(`आम्ही या अटी बदलू शकतो. ऑर्डरच्या वेळी या पेजवर असलेल्या अटी त्या ऑर्डरला लागू होतील. प्रश्न असल्यास संपर्क करा: ${mail} किंवा ${tel}. पत्ता: 242, NH753, तिरोडा रोड, कुडवा, गोंदिया, महाराष्ट्र 441614.`)]
     ]},
     privacy: { title: 'प्रायव्हसी पॉलिसी', parts: [
-      ['1. ही पॉलिसी कशाबद्दल आहे', p('तुम्ही ही वेबसाइट पाहता, आमच्याशी संपर्क करता किंवा आमच्यासोबत व्यवसाय करता, तेव्हा कल्याण कम्युनिकेशन तुमची वैयक्तिक माहिती कशी हाताळतं, हे इथे सांगितलं आहे.')],
-      ['2. आम्ही कोणती माहिती घेतो', ul('<b>संपर्क केल्यावर:</b> तुमचं नाव, फोन नंबर, ईमेल, व्यवसायाचं नाव आणि तुम्ही सांगितलेली माहिती.', '<b>ऑर्डर दिल्यावर:</b> बिल आणि डिलिव्हरीची माहिती, आणि पेमेंटची नोंद.', '<b>सेवेसाठी गरज असल्यास:</b> ओळखीची किंवा व्यवसायाची कागदपत्रं, जसं सिम, ब्रॉडबँड, फिनटेक किंवा सोलरच्या कामासाठी.', '<b>वेबसाइट पाहिल्यावर:</b> आमची होस्टिंग सेवा GitHub Pages सुरक्षेसाठी IP अ‍ॅड्रेससारखी तांत्रिक माहिती नोंदवू शकते.')],
+      ['1. ही पॉलिसी कशाबद्दल आहे', p('तुम्ही ही वेबसाइट पाहता, आमच्याशी संपर्क करता किंवा आमच्याकडून खरेदी करता, तेव्हा कल्याण कम्युनिकेशन तुमची वैयक्तिक माहिती कशी हाताळतं, हे इथे सांगितलं आहे.')],
+      ['2. आम्ही कोणती माहिती घेतो', ul('<b>संपर्क केल्यावर:</b> तुमचं नाव, फोन नंबर, ईमेल आणि तुम्ही सांगितलेली माहिती.', '<b>ऑर्डर दिल्यावर:</b> बिल आणि डिलिव्हरीची माहिती, आणि पेमेंटची नोंद.', '<b>सेवेसाठी गरज असल्यास:</b> ओळखीची किंवा इतर कागदपत्रं, जसं सिम, ब्रॉडबँड, फिनटेक किंवा सोलरच्या कामासाठी.', '<b>वेबसाइट पाहिल्यावर:</b> आमची होस्टिंग सेवा GitHub Pages सुरक्षेसाठी IP अ‍ॅड्रेससारखी तांत्रिक माहिती नोंदवू शकते.')],
       ['3. लॉगिन विंडो', p('ग्राहक लॉगिन अजून सुरू झालेलं नाही. लॉगिन विंडोमध्ये लिहिलेलं काहीही सेव्ह होत नाही किंवा पाठवलं जात नाही.')],
       ['4. माहितीचा वापर', ul('तुम्हाला उत्तर देण्यासाठी आणि कोटेशन बनवण्यासाठी.', 'ऑर्डर पूर्ण करण्यासाठी, बिल देण्यासाठी आणि सपोर्टसाठी.', 'कायदा, कर आणि KYC चे नियम पाळण्यासाठी.', 'ऑफर पाठवण्यासाठी, फक्त तुमची संमती असल्यास. तुम्ही त्या कधीही बंद करू शकता.')],
       ['5. माहिती कोणाला दिली जाते', p('आम्ही वैयक्तिक माहिती विकत नाही. तुमचं काम पूर्ण करण्यासाठी टेलिकॉम ऑपरेटर, बँक, उत्पादक, डिलिव्हरी आणि सर्व्हिस पार्टनर यांना फक्त गरजेची माहिती दिली जाते, आणि कायद्याने मागितल्यास सरकारी विभागांना. WhatsApp वर संपर्क केल्यास WhatsApp ची स्वतःची प्रायव्हसी पॉलिसीही लागू होते.')],
       ['6. माहिती किती काळ ठेवली जाते', p('चौकशी, ऑर्डर, वॉरंटी किंवा सपोर्टसाठी गरज असेपर्यंत, आणि कर किंवा इतर कायद्यांनुसार आवश्यक असेल तितका काळ आम्ही माहिती ठेवतो. त्यानंतर ती काढून टाकतो.')],
       ['7. सुरक्षा', p('वैयक्तिक माहिती मोजक्याच लोकांना पाहता येते आणि तिच्या सुरक्षेसाठी योग्य काळजी घेतली जाते. डेटा लीकचा तुमच्यावर परिणाम झाला, तर कायद्यानुसार तुम्हाला आणि संबंधित विभागाला कळवलं जाईल.')],
       ['8. तुमचे हक्क', p(`लागू भारतीय कायद्यानुसार, अंमलात आल्यावर डिजिटल वैयक्तिक डेटा संरक्षण अधिनियम, 2023 सह, तुम्ही तुमची माहिती पाहण्याची, दुरुस्त करण्याची किंवा काढून टाकण्याची मागणी करू शकता, संमती मागे घेऊ शकता किंवा तक्रार करू शकता. ${mail} वर लिहा. आधी तुमची ओळख तपासावी लागू शकते.`)],
-      ['9. मुलं', p('आमच्या सेवा व्यवसाय आणि प्रौढांसाठी आहेत. आम्ही जाणूनबुजून 18 वर्षांखालील व्यक्तींची माहिती घेत नाही.')],
+      ['9. मुलं', p('आमच्या सेवा प्रौढांसाठी आहेत. आम्ही जाणूनबुजून 18 वर्षांखालील व्यक्तींची माहिती घेत नाही.')],
       ['10. बदल आणि संपर्क', p(`आम्ही ही पॉलिसी बदलू शकतो आणि तेव्हा वरची तारीखही बदलेल. प्रायव्हसीबद्दल प्रश्न किंवा तक्रार असल्यास संपर्क करा: ${mail} किंवा ${tel}. पत्ता: 242, NH753, तिरोडा रोड, कुडवा, गोंदिया, महाराष्ट्र 441614.`)]
     ]},
     cookies: { title: 'कुकी पॉलिसी', parts: [

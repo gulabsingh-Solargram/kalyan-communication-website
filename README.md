@@ -1,6 +1,6 @@
 # Kalyan Communication website
 
-One-page website for Kalyan Communication, a wholesale business established in 2000.
+One-page website for Kalyan Communication, established in 2000.
 Plain HTML, CSS and JavaScript, with no build step. GitHub Pages serves `main` at www.kalyancommunication.com.
 
 - `index.html`: page content in English, and the shop illustration
@@ -13,4 +13,4 @@ Plain HTML, CSS and JavaScript, with no build step. GitHub Pages serves `main` a
 
 When you change text, change all three languages. Add `?lang=hi`, `?lang=mr` or `?lang=en` to a link to open that language.
 
-Not yet provided, so not shown: opening and closing times, Grievance Officer's name and exact refund periods.
+Not yet provided, so not shown: Grievance Officer's name and exact refund periods.
