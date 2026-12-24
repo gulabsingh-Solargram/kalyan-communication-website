@@ -1,9 +1,16 @@
 # Kalyan Communication website
 
-One-page website for Kalyan Communication (Est. 2000).
+One-page website for Kalyan Communication, established in 2000.
+Plain HTML, CSS and JavaScript, with no build step. GitHub Pages serves `main` at www.kalyancommunication.com.
 
-- `index.html` — page content (all text and policies)
-- `styles.css` — colours, fonts and layout (edit the tokens at the top)
-- `script.js` — demo login window (visual only, nothing is stored or sent)
+- `index.html`: page content in English, and the shop illustration
+- `i18n.js`: the same text in Hindi and Marathi (keys match the `data-i` attributes)
+- `policies.js`: the six policies in all three languages
+- `styles.css`: colours, fonts and layout (main colours are at the top)
+- `script.js`: language switch, WhatsApp links, policy window and login window (visual only, nothing is stored or sent)
+- `fonts/`: Baloo 2 and Mukta, self-hosted under the SIL Open Font License
+- `share.jpg`: picture shown when the link is shared
 
-Highlighted placeholders in the policies, such as `[Contact Email]` and `[Registered Address]`, must be filled in before going live.
+When you change text, change all three languages. Add `?lang=hi`, `?lang=mr` or `?lang=en` to a link to open that language.
+
+Not yet provided, so not shown: Grievance Officer's name and exact refund periods.
