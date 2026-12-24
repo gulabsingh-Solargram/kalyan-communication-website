@@ -150,6 +150,11 @@ form p{margin-top:14px;color:var(--soft)}
   .bar{grid-template-columns:1fr 1fr}
   footer ul{grid-template-columns:minmax(0,1fr)}
 }
+@media(max-width:380px){
+  header{column-gap:10px}
+  header .brand{font-size:20px}
+  .login{padding:0 14px}
+}
 @media(prefers-reduced-motion:no-preference){
   .waves path{animation:wave 2.400s ease-in-out infinite}
   .waves path+path{animation-delay:.35s}
